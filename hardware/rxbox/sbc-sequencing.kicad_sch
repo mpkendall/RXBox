@@ -5023,7 +5023,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
+		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bea116ed-82a9-4c7e-952a-60a67e50d331")
 		(property "Reference" "#PWR023"
@@ -5280,7 +5280,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
+		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cd25fd4d-25fa-4934-9044-503de16f4e3f")
 		(property "Reference" "R13"
@@ -5623,7 +5623,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
+		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e4e7c24d-e693-413b-afca-965094441b99")
 		(property "Reference" "#PWR028"

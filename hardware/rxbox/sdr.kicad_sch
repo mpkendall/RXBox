@@ -1,0 +1,18 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "776615d2-7829-4410-b437-f1f2c8cac76b")
+	(paper "A4")
+	(lib_symbols)
+	(text "antenna"
+		(exclude_from_sim no)
+		(at 56.388 90.17 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "37bd3f67-822c-4923-8379-81ed6ef81fa0")
+	)
+)

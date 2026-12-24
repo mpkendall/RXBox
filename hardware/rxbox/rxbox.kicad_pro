@@ -485,6 +485,10 @@
         "~{RTS}",
         "TXD",
         "RXD"
+      ],
+      "USB": [
+        "D+",
+        "D-"
       ]
     },
     "connection_grid_size": 50.0,
@@ -527,7 +531,7 @@
         "uuid": "4bda69c0-d40e-4af8-940b-109cd2045912"
       }
     ],
-    "used_designators": "U1,U12-13,R25-67,JP2-3,TP1-8,#PWR41-45,#PWR59-78,#PWR80,#PWR82-126,Y2-3,L8,D4,C32,C34-49,C54-88,J2",
+    "used_designators": "J2,C32,C34-49,C54-90,D4,L8,Y2-3,#PWR24-25,#PWR41-45,#PWR59-78,#PWR80,#PWR82-132,TP1-9,JP1-3,R25-70,U1,U12-13,SW1-2",
     "variants": []
   },
   "sheets": [
@@ -552,8 +556,8 @@
       "sequencing"
     ],
     [
-      "f4641733-9192-4a16-8912-57d5ce082289",
-      "dev"
+      "f8815bc2-cc0b-44ba-a3e1-96493db50fa5",
+      "usb"
     ],
     [
       "0d1e87e5-577e-4d86-8f27-48323346a7c4",
@@ -566,6 +570,10 @@
     [
       "1085701e-924b-46bc-b1ea-142e7bcb1310",
       "storage"
+    ],
+    [
+      "176ec4cc-d33a-404d-aba3-c8e8b30d6a5e",
+      "sdr"
     ]
   ],
   "text_variables": {},
