@@ -17,6 +17,16 @@
 	)
 	(bus
 		(pts
+			(xy 86.36 76.2) (xy 99.06 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "29e026bb-d4df-46de-af51-387b61469c28")
+	)
+	(bus
+		(pts
 			(xy 114.3 101.6) (xy 114.3 107.95)
 		)
 		(stroke
@@ -64,6 +74,26 @@
 			(type default)
 		)
 		(uuid "538235e2-94cb-4214-b0b6-cb434da047ac")
+	)
+	(bus
+		(pts
+			(xy 86.36 73.66) (xy 99.06 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "815d65c0-e6a6-447e-9a87-d45ee2e954a7")
+	)
+	(bus
+		(pts
+			(xy 86.36 71.12) (xy 99.06 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8737a329-a79e-469a-8a32-eea59741f5f8")
 	)
 	(bus
 		(pts
@@ -243,6 +273,82 @@
 			(project "rxbox"
 				(path "/4bda69c0-d40e-4af8-940b-109cd2045912/e6dabd82-beec-4023-a66f-b67e0b07de29"
 					(page "9")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 67.31 63.5)
+		(size 19.05 20.32)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "5730e9e1-4321-4bbf-9d68-ca2b929b36ec")
+		(property "Sheetname" "usb"
+			(at 67.31 62.7884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "usb.kicad_sch"
+			(at 67.31 84.4046 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "USB0{USB}" input
+			(at 86.36 71.12 0)
+			(uuid "88a4738c-5f1a-45e7-a0ac-1c3f7c2ae108")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "USB1{USB}" input
+			(at 86.36 73.66 0)
+			(uuid "039c4a95-42c1-4808-bee5-4bbf5257243d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "DEBUG{UART}" input
+			(at 86.36 76.2 0)
+			(uuid "6448bad9-4e2f-46c3-a818-80cfe1faa789")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "rxbox"
+				(path "/4bda69c0-d40e-4af8-940b-109cd2045912/e6dabd82-beec-4023-a66f-b67e0b07de29"
+					(page "6")
 				)
 			)
 		)
@@ -464,6 +570,36 @@
 		(pin "{DDR_DATA}" bidirectional
 			(at 109.22 101.6 270)
 			(uuid "f988cdc7-a70d-4879-a887-671aa812a955")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "USB0{USB}" input
+			(at 99.06 71.12 180)
+			(uuid "cc71e54c-f58f-40f4-ac56-e0d2ce50c3b1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "USB1{USB}" input
+			(at 99.06 73.66 180)
+			(uuid "ca459ead-279b-492a-ad6d-0473e44e3589")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DEBUG{UART}" input
+			(at 99.06 76.2 180)
+			(uuid "0288db10-d820-4682-825c-5e332a0d2fe2")
 			(effects
 				(font
 					(size 1.27 1.27)

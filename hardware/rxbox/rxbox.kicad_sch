@@ -5,9 +5,149 @@
 	(uuid "4bda69c0-d40e-4af8-940b-109cd2045912")
 	(paper "A4")
 	(lib_symbols)
+	(bus
+		(pts
+			(xy 147.32 114.3) (xy 147.32 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0453e42f-5fb5-4dc4-8af8-0eaa28caffe9")
+	)
+	(bus
+		(pts
+			(xy 99.06 86.36) (xy 111.76 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "15438cd5-4cf2-4757-bfdf-2d1352309652")
+	)
+	(bus
+		(pts
+			(xy 172.72 80.01) (xy 181.61 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1e23eea6-8ab2-488f-8149-32be669a1979")
+	)
+	(bus
+		(pts
+			(xy 149.86 114.3) (xy 149.86 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2b589f86-9c0e-41b5-a803-baf548fb4843")
+	)
+	(bus
+		(pts
+			(xy 172.72 85.09) (xy 181.61 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "37d8cb4d-094a-41b8-90ad-dd9c14a4b65c")
+	)
+	(bus
+		(pts
+			(xy 172.72 82.55) (xy 181.61 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "425e297e-1ae2-4f45-9d0e-1d38b7acddb9")
+	)
+	(bus
+		(pts
+			(xy 119.38 114.3) (xy 119.38 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4924666b-995f-41ea-b57d-b5cb05c94fa9")
+	)
+	(bus
+		(pts
+			(xy 172.72 105.41) (xy 181.61 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "51050ec3-5a65-4665-ba80-92686a533989")
+	)
+	(bus
+		(pts
+			(xy 121.92 114.3) (xy 121.92 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "527afa9e-6106-47b0-a068-fc5f5bdb59cb")
+	)
+	(bus
+		(pts
+			(xy 99.06 88.9) (xy 111.76 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6ee1edba-6611-4baa-8dd1-5e855ba863c8")
+	)
+	(bus
+		(pts
+			(xy 124.46 114.3) (xy 124.46 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8454bb97-e378-497a-93e5-20c37eb7cfce")
+	)
+	(bus
+		(pts
+			(xy 127 114.3) (xy 127 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a50dddb9-cf4f-4517-90a3-17474f54761c")
+	)
+	(bus
+		(pts
+			(xy 99.06 83.82) (xy 111.76 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a7b86473-ca85-49b9-bc3e-ac7cbdb20ffe")
+	)
+	(bus
+		(pts
+			(xy 133.35 67.31) (xy 133.35 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cade9d1b-a473-4688-a7b5-06b5c867a5a0")
+	)
 	(sheet
-		(at 184.785 79.375)
-		(size 25.4 19.05)
+		(at 80.01 99.06)
+		(size 19.05 13.97)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -22,7 +162,7 @@
 		)
 		(uuid "176ec4cc-d33a-404d-aba3-c8e8b30d6a5e")
 		(property "Sheetname" "sdr"
-			(at 184.785 78.6634 0)
+			(at 80.01 98.3484 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -33,7 +173,7 @@
 			)
 		)
 		(property "Sheetfile" "sdr.kicad_sch"
-			(at 184.785 99.0096 0)
+			(at 80.01 113.6146 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -52,8 +192,8 @@
 		)
 	)
 	(sheet
-		(at 133.35 77.47)
-		(size 29.845 33.02)
+		(at 181.61 99.06)
+		(size 21.59 12.7)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -66,9 +206,9 @@
 		(fill
 			(color 0 0 0 0)
 		)
-		(uuid "e6dabd82-beec-4023-a66f-b67e0b07de29")
-		(property "Sheetname" "sbc"
-			(at 133.35 76.7584 0)
+		(uuid "1f03c5d2-5108-4471-b5e5-9af0199914db")
+		(property "Sheetname" "panel"
+			(at 181.61 98.3484 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -78,8 +218,8 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "sbc.kicad_sch"
-			(at 133.35 111.0746 0)
+		(property "Sheetfile" "panel.kicad_sch"
+			(at 181.61 112.3446 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -87,6 +227,16 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(pin "SCREEN{PARALLEL}" input
+			(at 181.61 105.41 180)
+			(uuid "8146cde0-8b25-4a1c-9f9d-54f475a93f39")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 		(instances
@@ -98,8 +248,8 @@
 		)
 	)
 	(sheet
-		(at 83.82 79.375)
-		(size 19.05 17.78)
+		(at 125.73 43.18)
+		(size 15.24 24.13)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -112,9 +262,227 @@
 		(fill
 			(color 0 0 0 0)
 		)
-		(uuid "f8815bc2-cc0b-44ba-a3e1-96493db50fa5")
+		(uuid "214ac04b-6663-43ee-b9c7-589c3afc4d34")
+		(property "Sheetname" "power"
+			(at 125.0184 67.31 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "sbc-power.kicad_sch"
+			(at 141.5546 67.31 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "{T113_POWERCTL}" bidirectional
+			(at 133.35 67.31 270)
+			(uuid "ff0b7046-283c-40ec-af91-74bb7ff9edb6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "rxbox"
+				(path "/4bda69c0-d40e-4af8-940b-109cd2045912"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 113.03 120.65)
+		(size 20.32 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "6263f1cd-fbcc-403e-9f53-d59a16ff637e")
+		(property "Sheetname" "ddr3"
+			(at 112.3184 146.05 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "ddr3.kicad_sch"
+			(at 133.9346 146.05 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "{DDR_DATA}" bidirectional
+			(at 121.92 120.65 90)
+			(uuid "a7b33107-8380-47ff-b210-a526ed1332d5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "{DDR_CLOCK}" input
+			(at 127 120.65 90)
+			(uuid "ba6ff9ce-3b32-4c4c-a335-29ea9f3f42d5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "{DDR_ADDR}" bidirectional
+			(at 119.38 120.65 90)
+			(uuid "e9b1192c-0d5b-4efd-89e8-cb14d23d06b4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "{DDR_CMD}" input
+			(at 124.46 120.65 90)
+			(uuid "1fbdf984-8ce1-4915-bae7-da47eb6cfe20")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "rxbox"
+				(path "/4bda69c0-d40e-4af8-940b-109cd2045912"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 181.61 76.2)
+		(size 21.59 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "9a85c6c1-28df-4e12-b34a-52cfd642735d")
+		(property "Sheetname" "wifi"
+			(at 181.61 75.4884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "wifi.kicad_sch"
+			(at 181.61 89.4846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "WIFI{SDIO}" input
+			(at 181.61 82.55 180)
+			(uuid "ac34e94d-eaf8-453a-906e-05e080a867ec")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BT{UART}" input
+			(at 181.61 80.01 180)
+			(uuid "ebbbb309-6276-4a4b-a409-d8a25bb7e9d3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "{2G4_CTL}" input
+			(at 181.61 85.09 180)
+			(uuid "a9d06287-73dd-48d4-b7c2-22de07678b31")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "rxbox"
+				(path "/4bda69c0-d40e-4af8-940b-109cd2045912"
+					(page "9")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 80.01 78.74)
+		(size 19.05 15.24)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "9e99db65-499f-4292-a7b1-e168bfa4e494")
 		(property "Sheetname" "usb"
-			(at 83.82 78.6634 0)
+			(at 80.01 78.0284 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -125,7 +493,7 @@
 			)
 		)
 		(property "Sheetfile" "usb.kicad_sch"
-			(at 83.82 97.7396 0)
+			(at 80.01 94.5646 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -135,10 +503,292 @@
 				(justify left top)
 			)
 		)
+		(pin "USB0{USB}" input
+			(at 99.06 83.82 0)
+			(uuid "919ddb11-a515-4cef-adf5-a6faecf0fc64")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "USB1{USB}" input
+			(at 99.06 86.36 0)
+			(uuid "b3279fef-a492-4c59-a0ee-c3c3f686997a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "DEBUG{UART}" input
+			(at 99.06 88.9 0)
+			(uuid "440e4d54-5be7-4d01-88f2-668718309adc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "rxbox"
+				(path "/4bda69c0-d40e-4af8-940b-109cd2045912"
+					(page "8")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 138.43 120.65)
+		(size 20.32 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "a55894be-b59d-45ae-8155-300435837edd")
+		(property "Sheetname" "storage"
+			(at 137.7184 146.05 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "storage.kicad_sch"
+			(at 159.3346 146.05 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "NOR{SPI WP HOLD}" input
+			(at 149.86 120.65 90)
+			(uuid "b9d5d01b-2bba-4401-b835-4946906e5591")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "{SDHC}" input
+			(at 147.32 120.65 90)
+			(uuid "f04133a7-9166-412f-86d5-c0b62160e98e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 		(instances
 			(project "rxbox"
 				(path "/4bda69c0-d40e-4af8-940b-109cd2045912"
 					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 111.76 76.2)
+		(size 60.96 38.1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "dfc79d90-2d5d-4066-bcb2-7cd6d9164d2f")
+		(property "Sheetname" "t113"
+			(at 111.76 75.4884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "t113.kicad_sch"
+			(at 111.76 114.8846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "{T113_POWERCTL}" bidirectional
+			(at 133.35 76.2 90)
+			(uuid "f123ea56-c3e0-4205-9cf4-0f520308e014")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "BT{UART}" input
+			(at 172.72 80.01 0)
+			(uuid "193f2688-eb96-45f7-829c-6d634db4d0ba")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "WIFI{SDIO}" input
+			(at 172.72 82.55 0)
+			(uuid "7f3f0bb9-4d9d-4de1-9a00-d4756da29b2e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "{2G4_CTL}" input
+			(at 172.72 85.09 0)
+			(uuid "52c4f08f-c0e4-45b1-9150-c1ea5653c497")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SDBOOT{SDHC}" input
+			(at 147.32 114.3 270)
+			(uuid "940cdde4-bff8-47c2-b3bd-934a8c8247d5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "NOR{SPI WP HOLD}" input
+			(at 149.86 114.3 270)
+			(uuid "1bec1364-3234-49a5-9d52-675f4c9e5b0d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "{DDR_CMD}" input
+			(at 124.46 114.3 270)
+			(uuid "65e54910-38e9-4178-b41e-a454faee3ff6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "{DDR_ADDR}" bidirectional
+			(at 119.38 114.3 270)
+			(uuid "94f6fc78-ecf7-445d-8f82-d4ada9fc29fe")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "{DDR_CLOCK}" input
+			(at 127 114.3 270)
+			(uuid "b47007a8-4c3f-4aab-a63b-a5b259584585")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "{DDR_DATA}" bidirectional
+			(at 121.92 114.3 270)
+			(uuid "db8da4ca-fe79-44bf-9e4a-09bd99989760")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "USB0{USB}" input
+			(at 111.76 83.82 180)
+			(uuid "f57cf91b-6b41-4e8c-ad5f-b765154fa6bd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "USB1{USB}" input
+			(at 111.76 86.36 180)
+			(uuid "295a88fe-5174-4a9b-9bd0-f7306fdc3b8e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DEBUG{UART}" input
+			(at 111.76 88.9 180)
+			(uuid "10c3a753-05a8-4918-a3b8-fb2211a4cd19")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SCREEN{PARALLEL}" input
+			(at 172.72 105.41 0)
+			(uuid "ed8286e8-2e57-429b-9942-3388ebcdb736")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "rxbox"
+				(path "/4bda69c0-d40e-4af8-940b-109cd2045912"
+					(page "7")
 				)
 			)
 		)

@@ -2078,7 +2078,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 66.04 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -2112,14 +2112,14 @@
 			)
 		)
 		(pin "1"
-			(uuid "3827b67f-b33d-48f9-b521-b09d9808d706")
+			(uuid "b9a24748-d0c7-453d-ba55-46a8a6056aa5")
 		)
 		(pin "2"
-			(uuid "d715721e-4eaf-4be8-bf44-08479a7b4aaa")
+			(uuid "3985dcb9-8e8c-427c-a836-9d61d501890f")
 		)
 		(instances
 			(project "rxbox"
-				(path "/4bda69c0-d40e-4af8-940b-109cd2045912/e6dabd82-beec-4023-a66f-b67e0b07de29/1085701e-924b-46bc-b1ea-142e7bcb1310"
+				(path "/4bda69c0-d40e-4af8-940b-109cd2045912/a55894be-b59d-45ae-8155-300435837edd"
 					(reference "R55")
 					(unit 1)
 				)
@@ -2191,14 +2191,14 @@
 			)
 		)
 		(pin "1"
-			(uuid "6907ab9b-03d0-4ca7-8dde-00eba1aae47a")
+			(uuid "e6969981-5313-4af1-aa45-e9b53e48f4c7")
 		)
 		(pin "2"
-			(uuid "ce214724-c854-439e-9ad9-5b314bec6e88")
+			(uuid "b926b8d8-9c61-43c2-ab4a-40961b5006d3")
 		)
 		(instances
 			(project "rxbox"
-				(path "/4bda69c0-d40e-4af8-940b-109cd2045912/e6dabd82-beec-4023-a66f-b67e0b07de29/1085701e-924b-46bc-b1ea-142e7bcb1310"
+				(path "/4bda69c0-d40e-4af8-940b-109cd2045912/a55894be-b59d-45ae-8155-300435837edd"
 					(reference "R61")
 					(unit 1)
 				)
@@ -2237,7 +2237,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 67.31 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -2271,14 +2271,14 @@
 			)
 		)
 		(pin "1"
-			(uuid "05746ea9-a1ff-4def-b379-85d403d5e5cc")
+			(uuid "1c181b24-8eb6-419f-bc8b-5d6f71784165")
 		)
 		(pin "2"
-			(uuid "1a4405d5-c835-44b9-aa67-54ad3bdcdfea")
+			(uuid "4b454e60-90ce-4cbe-a4c7-0795c86f655d")
 		)
 		(instances
 			(project "rxbox"
-				(path "/4bda69c0-d40e-4af8-940b-109cd2045912/e6dabd82-beec-4023-a66f-b67e0b07de29/1085701e-924b-46bc-b1ea-142e7bcb1310"
+				(path "/4bda69c0-d40e-4af8-940b-109cd2045912/a55894be-b59d-45ae-8155-300435837edd"
 					(reference "R53")
 					(unit 1)
 				)
@@ -2352,11 +2352,11 @@
 			)
 		)
 		(pin "1"
-			(uuid "59b56895-09a3-4287-bb93-0b9b95aaa17b")
+			(uuid "d8877f8e-06a0-4d9b-a915-b36a55b0bf56")
 		)
 		(instances
 			(project "rxbox"
-				(path "/4bda69c0-d40e-4af8-940b-109cd2045912/e6dabd82-beec-4023-a66f-b67e0b07de29/1085701e-924b-46bc-b1ea-142e7bcb1310"
+				(path "/4bda69c0-d40e-4af8-940b-109cd2045912/a55894be-b59d-45ae-8155-300435837edd"
 					(reference "#PWR0104")
 					(unit 1)
 				)
@@ -2395,7 +2395,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 58.42 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -2429,14 +2429,14 @@
 			)
 		)
 		(pin "1"
-			(uuid "1ab8218d-443b-4f86-afc1-d31f0a99df34")
+			(uuid "53d8885f-8481-4f8f-a1b0-31632fde8be7")
 		)
 		(pin "2"
-			(uuid "d2949ab7-b5d6-45c9-bca3-2fd8c6042772")
+			(uuid "f63a4d12-5422-47ed-b137-e02524a8a125")
 		)
 		(instances
 			(project "rxbox"
-				(path "/4bda69c0-d40e-4af8-940b-109cd2045912/e6dabd82-beec-4023-a66f-b67e0b07de29/1085701e-924b-46bc-b1ea-142e7bcb1310"
+				(path "/4bda69c0-d40e-4af8-940b-109cd2045912/a55894be-b59d-45ae-8155-300435837edd"
 					(reference "C64")
 					(unit 1)
 				)
@@ -2510,11 +2510,11 @@
 			)
 		)
 		(pin "1"
-			(uuid "5421ef71-537e-4d8d-8c6b-b369a32caca6")
+			(uuid "24cb6d28-1d3a-424b-a2de-9ba917552f9c")
 		)
 		(instances
 			(project "rxbox"
-				(path "/4bda69c0-d40e-4af8-940b-109cd2045912/e6dabd82-beec-4023-a66f-b67e0b07de29/1085701e-924b-46bc-b1ea-142e7bcb1310"
+				(path "/4bda69c0-d40e-4af8-940b-109cd2045912/a55894be-b59d-45ae-8155-300435837edd"
 					(reference "#PWR0102")
 					(unit 1)
 				)
@@ -2586,14 +2586,14 @@
 			)
 		)
 		(pin "1"
-			(uuid "4b15c52e-ccc7-45b3-84e2-fe9385527419")
+			(uuid "605d214b-7b06-425c-ae0d-10680c605c76")
 		)
 		(pin "2"
-			(uuid "5e76e4bc-67a3-4e4b-b60b-a4edb53f8c1e")
+			(uuid "7ea90ea9-62a9-4357-860f-d0e2dc070d6b")
 		)
 		(instances
 			(project "rxbox"
-				(path "/4bda69c0-d40e-4af8-940b-109cd2045912/e6dabd82-beec-4023-a66f-b67e0b07de29/1085701e-924b-46bc-b1ea-142e7bcb1310"
+				(path "/4bda69c0-d40e-4af8-940b-109cd2045912/a55894be-b59d-45ae-8155-300435837edd"
 					(reference "R62")
 					(unit 1)
 				)
@@ -2668,35 +2668,35 @@
 			)
 		)
 		(pin "5"
-			(uuid "3eb552af-9c8f-48aa-94bf-f12aaa6c55ab")
+			(uuid "7ed39f7c-cc6b-44c0-b3a5-d2d914175e89")
 		)
 		(pin "4"
-			(uuid "4cc99e81-3437-4481-88a0-cbd005c170cf")
+			(uuid "c1c444c6-405a-4e9e-a8d5-2945734611bb")
 		)
 		(pin "3"
-			(uuid "7042783d-37ef-43a2-8ded-e24069af9425")
+			(uuid "d806c12a-dead-41a1-8db5-bf89fe961509")
 		)
 		(pin "2"
-			(uuid "ce6213c0-1750-4397-9592-4bee23064eff")
+			(uuid "64ec1984-a317-49c1-981e-1705b35225a0")
 		)
 		(pin "7"
-			(uuid "4295064f-038f-48e2-a4ce-1fdf1958458a")
+			(uuid "a1c5eeb3-749c-4120-8dfb-9fedaed03e2e")
 		)
 		(pin "8"
-			(uuid "35dedc63-3983-4b63-a1c6-3f7e46ab38be")
+			(uuid "64867581-bfe6-4476-a573-c42a232baff8")
 		)
 		(pin "9"
-			(uuid "902e5678-49eb-439a-834d-092e5dc793b5")
+			(uuid "09412505-4ac0-49c3-a464-11d7e016e332")
 		)
 		(pin "6"
-			(uuid "4bdb779a-6b77-4bee-a59b-805e890c70b7")
+			(uuid "75302b7a-0dba-4b04-a107-3d14865c2ab8")
 		)
 		(pin "1"
-			(uuid "49bb43e9-ffea-4db7-9f19-5fc593d929cf")
+			(uuid "e52e4d7c-430e-4e70-ae69-6de4c4fedd1c")
 		)
 		(instances
 			(project "rxbox"
-				(path "/4bda69c0-d40e-4af8-940b-109cd2045912/e6dabd82-beec-4023-a66f-b67e0b07de29/1085701e-924b-46bc-b1ea-142e7bcb1310"
+				(path "/4bda69c0-d40e-4af8-940b-109cd2045912/a55894be-b59d-45ae-8155-300435837edd"
 					(reference "U12")
 					(unit 1)
 				)
@@ -2771,11 +2771,11 @@
 			)
 		)
 		(pin "1"
-			(uuid "db48e1d1-55cb-4b8e-be8d-4f241653b65f")
+			(uuid "b2ff2491-23e4-4179-bacc-b213cf9d4b7a")
 		)
 		(instances
 			(project "rxbox"
-				(path "/4bda69c0-d40e-4af8-940b-109cd2045912/e6dabd82-beec-4023-a66f-b67e0b07de29/1085701e-924b-46bc-b1ea-142e7bcb1310"
+				(path "/4bda69c0-d40e-4af8-940b-109cd2045912/a55894be-b59d-45ae-8155-300435837edd"
 					(reference "#PWR098")
 					(unit 1)
 				)
@@ -2849,11 +2849,11 @@
 			)
 		)
 		(pin "1"
-			(uuid "29fab521-65c2-4cb9-9adc-da0cf917a6e2")
+			(uuid "01104911-609f-4390-a4a1-d1b57029e4f7")
 		)
 		(instances
 			(project "rxbox"
-				(path "/4bda69c0-d40e-4af8-940b-109cd2045912/e6dabd82-beec-4023-a66f-b67e0b07de29/1085701e-924b-46bc-b1ea-142e7bcb1310"
+				(path "/4bda69c0-d40e-4af8-940b-109cd2045912/a55894be-b59d-45ae-8155-300435837edd"
 					(reference "#PWR092")
 					(unit 1)
 				)
@@ -2894,7 +2894,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 200.66 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -2928,14 +2928,14 @@
 			)
 		)
 		(pin "1"
-			(uuid "43535b54-ff55-4e97-b8bc-8e7f09fb85fb")
+			(uuid "e681aa85-3a71-4b57-8b4b-4bd4a94f10dd")
 		)
 		(pin "2"
-			(uuid "af8e23be-2433-48c4-bc8a-27c4773b0d2c")
+			(uuid "d5ad8227-ae7c-4b16-bc87-3c1697b2ed58")
 		)
 		(instances
 			(project "rxbox"
-				(path "/4bda69c0-d40e-4af8-940b-109cd2045912/e6dabd82-beec-4023-a66f-b67e0b07de29/1085701e-924b-46bc-b1ea-142e7bcb1310"
+				(path "/4bda69c0-d40e-4af8-940b-109cd2045912/a55894be-b59d-45ae-8155-300435837edd"
 					(reference "R50")
 					(unit 1)
 				)
@@ -3010,11 +3010,11 @@
 			)
 		)
 		(pin "1"
-			(uuid "aab7699f-4629-40e5-9c3a-3c0e4686fc55")
+			(uuid "8f5850b2-1401-4805-8132-28da06942750")
 		)
 		(instances
 			(project "rxbox"
-				(path "/4bda69c0-d40e-4af8-940b-109cd2045912/e6dabd82-beec-4023-a66f-b67e0b07de29/1085701e-924b-46bc-b1ea-142e7bcb1310"
+				(path "/4bda69c0-d40e-4af8-940b-109cd2045912/a55894be-b59d-45ae-8155-300435837edd"
 					(reference "#PWR094")
 					(unit 1)
 				)
@@ -3087,38 +3087,38 @@
 			)
 		)
 		(pin "8"
-			(uuid "1f47c285-1073-414f-a518-bfe38a423965")
+			(uuid "c3eb2989-e89a-48c9-9f92-c757236aa75a")
 		)
 		(pin "3"
-			(uuid "779890ce-f633-43b9-9f54-653e11a32616")
+			(uuid "ff8d63b9-6629-41bb-ac0a-a4ba936c329d")
 		)
 		(pin "1"
-			(uuid "ebc95486-592c-48f9-bf11-be973e522ed2")
+			(uuid "a9bf5724-74aa-46a5-9364-2e55e3821391")
 		)
 		(pin "4"
-			(uuid "2e301fd6-f9c2-4c51-ab86-ef08222d4b24")
+			(uuid "8451fbea-13aa-44d7-ba36-ab903c3094c6")
 		)
 		(pin "6"
-			(uuid "8bd632b8-95e1-4d63-acf2-9b578d42786b")
+			(uuid "e2db77eb-e7f3-4046-823e-3fa99357cc17")
 		)
 		(pin "7"
-			(uuid "80e9435a-ac6b-439a-9628-5608fda14777")
+			(uuid "c709f7db-f22c-42a7-ab25-0c7ed607d580")
 		)
 		(pin "5"
-			(uuid "8a4e5469-62c9-408b-9c40-3dc8a96952a0")
+			(uuid "4eb93ff8-1d99-48d1-9ad4-47dcd68f407d")
 		)
 		(pin "SH"
-			(uuid "5c152941-b874-44d1-a565-00296019f166")
+			(uuid "d51a0242-18d7-4451-a205-629ef445884a")
 		)
 		(pin "2"
-			(uuid "77de099b-0ff5-465d-9bde-c5ac980d6378")
+			(uuid "13e87b46-222f-40a3-96f0-d4b6952ed2cc")
 		)
 		(pin "9"
-			(uuid "c0d8c938-644a-4f6f-9777-569fad57cb8a")
+			(uuid "149344ae-cdaf-42a6-a60e-2e2773f52b71")
 		)
 		(instances
 			(project "rxbox"
-				(path "/4bda69c0-d40e-4af8-940b-109cd2045912/e6dabd82-beec-4023-a66f-b67e0b07de29/1085701e-924b-46bc-b1ea-142e7bcb1310"
+				(path "/4bda69c0-d40e-4af8-940b-109cd2045912/a55894be-b59d-45ae-8155-300435837edd"
 					(reference "J2")
 					(unit 1)
 				)
@@ -3157,7 +3157,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 245.11 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -3191,14 +3191,14 @@
 			)
 		)
 		(pin "1"
-			(uuid "8669ade8-6b75-49e8-aa22-84a3fb85c01b")
+			(uuid "aa179826-14d1-444d-b7b2-816fbaa7f2e7")
 		)
 		(pin "2"
-			(uuid "92dd0651-23b8-4a32-bec1-43bf3ea61a29")
+			(uuid "b133ec13-9146-487d-934c-808928fcbf57")
 		)
 		(instances
 			(project "rxbox"
-				(path "/4bda69c0-d40e-4af8-940b-109cd2045912/e6dabd82-beec-4023-a66f-b67e0b07de29/1085701e-924b-46bc-b1ea-142e7bcb1310"
+				(path "/4bda69c0-d40e-4af8-940b-109cd2045912/a55894be-b59d-45ae-8155-300435837edd"
 					(reference "C62")
 					(unit 1)
 				)
@@ -3273,11 +3273,11 @@
 			)
 		)
 		(pin "1"
-			(uuid "3f5d15cc-20e8-497d-833b-47e7f7ff3111")
+			(uuid "2ac937bb-cb3a-4148-83e8-3ef877a536fa")
 		)
 		(instances
 			(project "rxbox"
-				(path "/4bda69c0-d40e-4af8-940b-109cd2045912/e6dabd82-beec-4023-a66f-b67e0b07de29/1085701e-924b-46bc-b1ea-142e7bcb1310"
+				(path "/4bda69c0-d40e-4af8-940b-109cd2045912/a55894be-b59d-45ae-8155-300435837edd"
 					(reference "#PWR0105")
 					(unit 1)
 				)
@@ -3351,11 +3351,11 @@
 			)
 		)
 		(pin "1"
-			(uuid "48d28f6f-2a5d-4b10-a2a4-5c8446a7e4be")
+			(uuid "7a53d3de-9d5d-4794-94cb-953872355386")
 		)
 		(instances
 			(project "rxbox"
-				(path "/4bda69c0-d40e-4af8-940b-109cd2045912/e6dabd82-beec-4023-a66f-b67e0b07de29/1085701e-924b-46bc-b1ea-142e7bcb1310"
+				(path "/4bda69c0-d40e-4af8-940b-109cd2045912/a55894be-b59d-45ae-8155-300435837edd"
 					(reference "#PWR096")
 					(unit 1)
 				)
@@ -3396,7 +3396,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 74.93 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -3430,14 +3430,14 @@
 			)
 		)
 		(pin "1"
-			(uuid "9aaef4e0-1282-409f-9fd2-64bda9995641")
+			(uuid "93744d95-1774-488c-9a61-071405a370b7")
 		)
 		(pin "2"
-			(uuid "d46e7e7a-449b-4c7d-bfc5-c5a33456927f")
+			(uuid "043e9595-7f94-4231-b706-fd6bf6ba8da0")
 		)
 		(instances
 			(project "rxbox"
-				(path "/4bda69c0-d40e-4af8-940b-109cd2045912/e6dabd82-beec-4023-a66f-b67e0b07de29/1085701e-924b-46bc-b1ea-142e7bcb1310"
+				(path "/4bda69c0-d40e-4af8-940b-109cd2045912/a55894be-b59d-45ae-8155-300435837edd"
 					(reference "R56")
 					(unit 1)
 				)
@@ -3511,11 +3511,11 @@
 			)
 		)
 		(pin "1"
-			(uuid "d27a2fd6-c671-479b-b957-7359224db476")
+			(uuid "897fe0ea-e495-46bf-a4f3-a0a086b80539")
 		)
 		(instances
 			(project "rxbox"
-				(path "/4bda69c0-d40e-4af8-940b-109cd2045912/e6dabd82-beec-4023-a66f-b67e0b07de29/1085701e-924b-46bc-b1ea-142e7bcb1310"
+				(path "/4bda69c0-d40e-4af8-940b-109cd2045912/a55894be-b59d-45ae-8155-300435837edd"
 					(reference "#PWR0101")
 					(unit 1)
 				)
@@ -3590,11 +3590,11 @@
 			)
 		)
 		(pin "1"
-			(uuid "5f6d3f16-6770-4035-baa7-4a4230724464")
+			(uuid "3c1f453f-4939-458d-90e0-b3e019cc07f2")
 		)
 		(instances
 			(project "rxbox"
-				(path "/4bda69c0-d40e-4af8-940b-109cd2045912/e6dabd82-beec-4023-a66f-b67e0b07de29/1085701e-924b-46bc-b1ea-142e7bcb1310"
+				(path "/4bda69c0-d40e-4af8-940b-109cd2045912/a55894be-b59d-45ae-8155-300435837edd"
 					(reference "#PWR093")
 					(unit 1)
 				)
@@ -3669,11 +3669,11 @@
 			)
 		)
 		(pin "1"
-			(uuid "c0c653a8-25c8-4076-ba9d-68557882d1d2")
+			(uuid "36eab692-901c-4261-bda1-4f356b060a99")
 		)
 		(instances
 			(project "rxbox"
-				(path "/4bda69c0-d40e-4af8-940b-109cd2045912/e6dabd82-beec-4023-a66f-b67e0b07de29/1085701e-924b-46bc-b1ea-142e7bcb1310"
+				(path "/4bda69c0-d40e-4af8-940b-109cd2045912/a55894be-b59d-45ae-8155-300435837edd"
 					(reference "#PWR0103")
 					(unit 1)
 				)
@@ -3714,7 +3714,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 218.44 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -3748,14 +3748,14 @@
 			)
 		)
 		(pin "1"
-			(uuid "66b22843-3233-4180-ae69-a8ccff0b7d43")
+			(uuid "46611bc8-e42f-4171-9cca-ab56960d0b36")
 		)
 		(pin "2"
-			(uuid "53b6e193-3d41-404c-8a3e-82f69c3f9128")
+			(uuid "b4e93377-850c-474f-9b74-34a315344627")
 		)
 		(instances
 			(project "rxbox"
-				(path "/4bda69c0-d40e-4af8-940b-109cd2045912/e6dabd82-beec-4023-a66f-b67e0b07de29/1085701e-924b-46bc-b1ea-142e7bcb1310"
+				(path "/4bda69c0-d40e-4af8-940b-109cd2045912/a55894be-b59d-45ae-8155-300435837edd"
 					(reference "R52")
 					(unit 1)
 				)
@@ -3829,11 +3829,11 @@
 			)
 		)
 		(pin "1"
-			(uuid "281d3ebf-6b8a-4cb3-980d-f8321f4720f6")
+			(uuid "b536f7d5-1b6c-48c7-a0c5-4fbe4f597bf2")
 		)
 		(instances
 			(project "rxbox"
-				(path "/4bda69c0-d40e-4af8-940b-109cd2045912/e6dabd82-beec-4023-a66f-b67e0b07de29/1085701e-924b-46bc-b1ea-142e7bcb1310"
+				(path "/4bda69c0-d40e-4af8-940b-109cd2045912/a55894be-b59d-45ae-8155-300435837edd"
 					(reference "#PWR095")
 					(unit 1)
 				)
@@ -3874,7 +3874,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 209.55 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -3908,14 +3908,14 @@
 			)
 		)
 		(pin "1"
-			(uuid "e2e985d1-5c19-42d7-9406-f7ec42ce9c27")
+			(uuid "96163529-f751-41c4-a17d-7cd1060f26dc")
 		)
 		(pin "2"
-			(uuid "08a815ac-0568-410f-9f1c-f48aa59b94d3")
+			(uuid "11e14567-36a4-4d1c-a67a-2c6ef1e7c2c4")
 		)
 		(instances
 			(project "rxbox"
-				(path "/4bda69c0-d40e-4af8-940b-109cd2045912/e6dabd82-beec-4023-a66f-b67e0b07de29/1085701e-924b-46bc-b1ea-142e7bcb1310"
+				(path "/4bda69c0-d40e-4af8-940b-109cd2045912/a55894be-b59d-45ae-8155-300435837edd"
 					(reference "R51")
 					(unit 1)
 				)
@@ -3989,11 +3989,11 @@
 			)
 		)
 		(pin "1"
-			(uuid "c0301ee3-2a5b-4f6b-a4d6-e65a14ad43cb")
+			(uuid "97a140c9-6807-4457-b8ce-48d6c8eb6898")
 		)
 		(instances
 			(project "rxbox"
-				(path "/4bda69c0-d40e-4af8-940b-109cd2045912/e6dabd82-beec-4023-a66f-b67e0b07de29/1085701e-924b-46bc-b1ea-142e7bcb1310"
+				(path "/4bda69c0-d40e-4af8-940b-109cd2045912/a55894be-b59d-45ae-8155-300435837edd"
 					(reference "#PWR097")
 					(unit 1)
 				)
